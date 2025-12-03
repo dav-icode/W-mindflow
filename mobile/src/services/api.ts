@@ -1,9 +1,5 @@
 import axios, { AxiosInstance, AxiosResponse, AxiosError } from 'axios';
 
-// Trocar baseURL conforme ambiente
-// Android Emulator: http://10.0.2.2:8080
-// iOS Simulator: http://localhost:8080
-// Celular Físico: http://SEU_IP_LOCAL:8080 (ex: http://192.168.1.100:8080)
 
 const api: AxiosInstance = axios.create({
   baseURL: 'http://localhost:8080/api',
